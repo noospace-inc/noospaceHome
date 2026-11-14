@@ -790,7 +790,7 @@ export default function ConnectUsSection() {
         </div>
         <div
           ref={contactCardRef}
-          className="absolute left-1/2 top-1/2 z-40 w-[min(92vw,1200px)] overflow-visible text-white opacity-0"
+          className="absolute left-1/2 top-1/2 z-40 max-h-[calc(100dvh-2rem)] w-[min(92vw,1200px)] overflow-y-auto overscroll-contain text-white opacity-0 md:max-h-none md:overflow-visible"
           style={{ transform: "translate(-50%, -50%) scale(.96)", transition: "opacity 120ms linear", pointerEvents: "none" }}
         >
           <div className="grid min-w-0 gap-10 md:grid-cols-[0.95fr_1.05fr] md:gap-14 lg:gap-20">
