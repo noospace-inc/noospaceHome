@@ -911,7 +911,6 @@ export default function ConnectUsSection() {
                 <div className="col-span-3 mt-2 border-t border-white/15 pt-4 sm:mt-3 sm:pt-5">
                   <p className="mb-2 text-white/45">Founder</p>
                   <p className="text-white">Muthukumaran S</p>
-                  <p className="mt-1 normal-case tracking-normal text-white/65">Student at Karpagam College of Engineering</p>
                 </div>
               </div>
             </div>
